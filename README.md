@@ -7,9 +7,9 @@ This repository contains open-source code for the paper **"Drift-Free 4DoF Pose 
 This repository compares the following approaches:
 
 1. **Proposed Method** - Our novel EKF-based approach for dual UWB localization (detailed in the paper above)
-2. **Method 13** - EKF tightly coupled method [[DOI](https://doi.org/10.1109/JIOT.2020.2965115)]
-3. **Method 14** - Sliding window filter [[DOI](https://doi.org/10.1109/LRA.2021.3067640)]
-4. **Method 15** - Dual UWB baseline heading estimation [[DOI](https://doi.org/10.1177/0142331217690218)]
+2. **Kalman-Filter-Based Integration of IMU and UWB for High-Accuracy Indoor Positioning and Navigation** [[DOI](https://doi.org/10.1109/JIOT.2020.2965115)]
+3. **Relative Position Estimation Between Two UWB Devices With IMUs** [[DOI](https://doi.org/10.1109/LRA.2021.3067640)]
+4. **A Novel Method for Estimating the Heading Angle for Underground Load-Haul-Dump Based on Ultra Wideband** [[DOI](https://doi.org/10.1177/0142331217690218)]
 
 ## Contents
 
@@ -18,10 +18,6 @@ Upon release, this repository will include:
 - **Implementation of all four methods** - Complete source code for the proposed method and the three comparison approaches
 - **Comparison datasets** - Experimental data used for method comparison and evaluation
 - **Analysis scripts** - Tools for visualizing and comparing performance across methods
-
-## Purpose
-
-This work presents a comparative study analyzing the performance of different localization methods using dual UWB systems. The comparison evaluates accuracy, robustness, and computational efficiency across various scenarios.
 
 ## Status
 
